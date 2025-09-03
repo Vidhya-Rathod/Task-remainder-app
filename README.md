@@ -2,7 +2,6 @@
 
 A modern, cross-platform Progressive Web App (PWA) for managing tasks with smart notifications and a clean, intuitive interface. Built with HTML, CSS, and JavaScript for seamless performance across all devices.
 
-![Task Reminder App Preview](https://via.placeholder.com/800x400/667eea/ffffff?text=Task+Reminder+App)
 
 ## ✨ Features
 
@@ -64,13 +63,6 @@ open index.html
 ```
 task-reminder-app/
 ├── index.html              # Main application file
-├── manifest.json           # PWA manifest (optional)
-├── sw.js                  # Service worker (optional)
-├── assets/
-│   ├── icons/             # App icons for PWA
-│   └── screenshots/       # App screenshots
-└── README.md              # This file
-```
 
 ## 🎯 How to Use
 
